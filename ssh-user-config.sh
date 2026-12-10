@@ -3,9 +3,9 @@ set -e
 
 # ============== DEFAULT CREDENTIALS ==============
 # Langsung pakai tanpa perlu set variable apapun
-: ${SSH_USERNAME:="kopi"}
-: ${SSH_PASSWORD:="kapal"}
-: ${ROOT_PASSWORD:="kapal"}
+: ${SSH_USERNAME:="aminah"}
+: ${SSH_PASSWORD:="bunda"}
+: ${ROOT_PASSWORD:="bunda"}
 : ${AUTHORIZED_KEYS:=""}
 
 echo ">>> SSH setup: user=$SSH_USERNAME"
